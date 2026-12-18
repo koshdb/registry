@@ -4,7 +4,7 @@
   "name": "Redis and Valkey",
   "version": "0.6.1",
   "repository": "https://github.com/koshdb/drivers",
-  "revision": "e7ecc6c498ffcd4fb0d6df41a2699c0ce73f8860",
+  "revision": "8fed02fc880689d05ac2610879a8f62f2c553f29",
   "ownerId": 366121442,
   "permissions": [
     "native-code",
