@@ -4,7 +4,7 @@
   "name": "DuckDB",
   "version": "0.6.1",
   "repository": "https://github.com/koshdb/drivers",
-  "revision": "ec66853a0e182097cb7e20295732f13d982fd86b",
+  "revision": "e7ecc6c498ffcd4fb0d6df41a2699c0ce73f8860",
   "ownerId": 366121442,
   "permissions": [
     "native-code",
