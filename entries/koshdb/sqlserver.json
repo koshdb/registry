@@ -2,9 +2,9 @@
   "id": "koshdb/sqlserver",
   "kind": "driver",
   "name": "SQL Server",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "repository": "https://github.com/koshdb/drivers",
-  "revision": "5d8db7e86330cb71394a9de639d3d3402ec9222e",
+  "revision": "bcc6b512c2300109f314901e6c96752d4298b6cf",
   "ownerId": 366121442,
   "permissions": [
     "native-code",
