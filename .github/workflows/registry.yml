@@ -1,0 +1,47 @@
+name: Registry
+
+on:
+  push:
+    branches: [main]
+  pull_request_target:
+    branches: [main]
+    types: [opened, reopened, synchronize, ready_for_review]
+
+# This repository is public. Even the checkout needs no token.
+permissions: {}
+
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      GIT_TERMINAL_PROMPT: 0
+      CARGO_BUILD_JOBS: 2
+    steps:
+      - name: Load trusted revision
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.sha }}
+          REPOSITORY: ${{ github.repository }}
+        run: |
+          git init -q
+          git remote add origin "https://github.com/$REPOSITORY.git"
+          git fetch --no-tags --depth=1 origin "$BASE"
+          git checkout -q --detach "$BASE"
+      - name: Validate the trusted index and checker
+        run: |
+          cargo fmt --all --check
+          cargo clippy --locked --all-targets -- -D warnings
+          cargo test --locked
+          cargo run --locked -- check
+      - name: Read candidate JSON from Git objects
+        if: github.event_name == 'pull_request_target'
+        env:
+          NUMBER: ${{ github.event.pull_request.number }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          AUTHOR_LOGIN: ${{ github.event.pull_request.user.login }}
+          AUTHOR_ID: ${{ github.event.pull_request.user.id }}
+        run: |
+          # Never check out or execute files from the proposed revision.
+          git fetch --no-tags --depth=1 origin "refs/pull/$NUMBER/head"
+          test "$(git rev-parse FETCH_HEAD)" = "$HEAD_SHA"
+          target/debug/kosh-registry review "$HEAD_SHA" "$AUTHOR_LOGIN" "$AUTHOR_ID"

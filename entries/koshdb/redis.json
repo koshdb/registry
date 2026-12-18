@@ -1,0 +1,14 @@
+{
+  "id": "koshdb/redis",
+  "kind": "driver",
+  "name": "Redis and Valkey",
+  "version": "0.6.0",
+  "repository": "https://github.com/koshdb/drivers",
+  "revision": "5d8db7e86330cb71394a9de639d3d3402ec9222e",
+  "ownerId": 366121442,
+  "permissions": [
+    "native-code",
+    "database",
+    "network"
+  ]
+}

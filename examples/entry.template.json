@@ -1,0 +1,10 @@
+{
+  "id": "your-login/example",
+  "kind": "plugin",
+  "name": "Example",
+  "version": "1.0.0",
+  "repository": "https://github.com/your-login/example",
+  "revision": "<full commit from git rev-parse HEAD>",
+  "ownerId": 0,
+  "permissions": ["native-code"]
+}

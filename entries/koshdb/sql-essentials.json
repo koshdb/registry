@@ -1,0 +1,10 @@
+{
+  "id": "koshdb/sql-essentials",
+  "kind": "plugin",
+  "name": "SQL Essentials",
+  "version": "1.0.0",
+  "repository": "https://github.com/koshdb/plugins",
+  "revision": "110ef353b2e556c0d1878431026baf8999c0c6ad",
+  "ownerId": 366121442,
+  "permissions": []
+}

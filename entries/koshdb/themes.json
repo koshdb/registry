@@ -1,0 +1,10 @@
+{
+  "id": "koshdb/themes",
+  "kind": "package",
+  "name": "Themes",
+  "version": "0.6.0",
+  "repository": "https://github.com/koshdb/packages",
+  "revision": "914c144fad29c3cdc054ac90c52f34bd67de0d81",
+  "ownerId": 366121442,
+  "permissions": []
+}
