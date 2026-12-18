@@ -4,7 +4,7 @@
   "name": "libSQL and Turso",
   "version": "0.6.1",
   "repository": "https://github.com/koshdb/drivers",
-  "revision": "8fed02fc880689d05ac2610879a8f62f2c553f29",
+  "revision": "c4a3e46b575821cf537e801b4462bd4f5cb5c5b2",
   "ownerId": 366121442,
   "permissions": [
     "native-code",
