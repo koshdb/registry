@@ -4,7 +4,7 @@
   "name": "PostgreSQL",
   "version": "0.6.1",
   "repository": "https://github.com/koshdb/drivers",
-  "revision": "c4a3e46b575821cf537e801b4462bd4f5cb5c5b2",
+  "revision": "013b41246916234941d6e4e5a63e020eaa052c94",
   "ownerId": 366121442,
   "permissions": [
     "native-code",
