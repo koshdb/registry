@@ -4,7 +4,7 @@
   "name": "SQL Server",
   "version": "0.6.1",
   "repository": "https://github.com/koshdb/drivers",
-  "revision": "99f3a3687d57ec7a213946f54c6ee36f9455dc61",
+  "revision": "1583a2fdcb7ce116823789f78d872dae886e186b",
   "ownerId": 366121442,
   "permissions": [
     "native-code",
