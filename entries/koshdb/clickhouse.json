@@ -4,7 +4,7 @@
   "name": "ClickHouse",
   "version": "0.6.1",
   "repository": "https://github.com/koshdb/drivers",
-  "revision": "148908ef7b6214470d4a60872b046f1f0d5b4a5c",
+  "revision": "cab94e4f55b057750051c04896c4a839edf7016a",
   "ownerId": 366121442,
   "permissions": [
     "native-code",
