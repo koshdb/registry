@@ -4,7 +4,7 @@
   "name": "MySQL and MariaDB",
   "version": "0.6.1",
   "repository": "https://github.com/koshdb/drivers",
-  "revision": "f0c973ac7c0c7c84e16e056febf964bc5bfdcbdc",
+  "revision": "86a0a602f440c1cff366c387815d9a470e11596f",
   "ownerId": 366121442,
   "permissions": [
     "native-code",
