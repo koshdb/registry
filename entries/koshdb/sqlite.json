@@ -4,7 +4,7 @@
   "name": "SQLite",
   "version": "0.6.1",
   "repository": "https://github.com/koshdb/drivers",
-  "revision": "432518c57ac463860628cf029149bba50c9c7c24",
+  "revision": "749c3634c10f653770b04f5184ddcf7736f79c56",
   "ownerId": 366121442,
   "permissions": [
     "native-code",
