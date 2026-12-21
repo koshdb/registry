@@ -4,7 +4,7 @@
   "name": "MongoDB",
   "version": "0.6.1",
   "repository": "https://github.com/koshdb/drivers",
-  "revision": "749c3634c10f653770b04f5184ddcf7736f79c56",
+  "revision": "21b52b9a51ead285c71888d2ccd7d35b325342d4",
   "ownerId": 366121442,
   "permissions": [
     "native-code",
