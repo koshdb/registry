@@ -3,8 +3,8 @@
   "kind": "driver",
   "name": "Redis and Valkey",
   "version": "0.6.2",
-  "repository": "https://github.com/koshdb/drivers",
-  "revision": "d3a7587d6c1f1ac0a6ab05cdb64b3b1ac49e74be",
+  "repository": "https://github.com/koshdb/driver-redis",
+  "revision": "cc9c2025f0cbe47f3551daf740435686d781a714",
   "ownerId": 366121442,
   "permissions": [
     "native-code",

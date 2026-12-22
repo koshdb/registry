@@ -3,8 +3,8 @@
   "kind": "driver",
   "name": "SQL Server",
   "version": "0.6.2",
-  "repository": "https://github.com/koshdb/drivers",
-  "revision": "d3a7587d6c1f1ac0a6ab05cdb64b3b1ac49e74be",
+  "repository": "https://github.com/koshdb/driver-sqlserver",
+  "revision": "6999959d96b6f03de80f2f2778013c950d599685",
   "ownerId": 366121442,
   "permissions": [
     "native-code",

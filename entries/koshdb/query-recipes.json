@@ -1,0 +1,10 @@
+{
+  "id": "koshdb/query-recipes",
+  "kind": "plugin",
+  "name": "Query Recipes",
+  "version": "1.0.0",
+  "repository": "https://github.com/koshdb/plugin-query-recipes",
+  "revision": "c7e2096682057b2a3f55c2bcd5ba82363a5fefb6",
+  "ownerId": 366121442,
+  "permissions": []
+}

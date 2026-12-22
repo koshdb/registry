@@ -6,13 +6,9 @@
 
 ## Official sources
 
-| Kind | Repository | Scope |
-| --- | --- | --- |
-| Driver | [koshdb/drivers](https://github.com/koshdb/drivers) | Native database driver families. MySQL also handles MariaDB and Redis also handles Valkey. |
-| Plugin | [koshdb/plugins](https://github.com/koshdb/plugins) | The SQL Essentials snippet manifest in `plugins/sql-essentials/extension.toml`. The development binary is outside this listing. |
-| Package | [koshdb/packages](https://github.com/koshdb/packages) | Theme data in `packages/themes/manifest.json`. |
+Each listing points to one repository and an exact commit. The repository name combines the kind and listing name. For example, [driver-mysql](https://github.com/koshdb/driver-mysql) serves both MySQL and MariaDB. [driver-redis](https://github.com/koshdb/driver-redis) serves Redis and Valkey. Shared protocol code lives in the [driver SDK](https://github.com/koshdb/drivers).
 
-Versions describe source code. A listing does not imply that a binary has been released, tested on your platform or approved for execution. Registry checks never fetch submitted URLs.
+[SQL Essentials](https://github.com/koshdb/plugin-sql-essentials) and [Query Recipes](https://github.com/koshdb/plugin-query-recipes) contribute data through `extension.toml`. [Kosh Tools](https://github.com/koshdb/plugin-kosh-tools) runs the local desktop command through standard input and output. The [themes package](https://github.com/koshdb/package-themes) contains the catalog and individual theme packs.
 
 ## Use the index
 

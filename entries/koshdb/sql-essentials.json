@@ -3,8 +3,8 @@
   "kind": "plugin",
   "name": "SQL Essentials",
   "version": "1.0.0",
-  "repository": "https://github.com/koshdb/plugins",
-  "revision": "110ef353b2e556c0d1878431026baf8999c0c6ad",
+  "repository": "https://github.com/koshdb/plugin-sql-essentials",
+  "revision": "730e0c8873fd391541ab5a9a274519dec6b57df5",
   "ownerId": 366121442,
   "permissions": []
 }

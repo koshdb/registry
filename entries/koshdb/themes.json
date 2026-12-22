@@ -3,8 +3,8 @@
   "kind": "package",
   "name": "Themes",
   "version": "0.6.0",
-  "repository": "https://github.com/koshdb/packages",
-  "revision": "914c144fad29c3cdc054ac90c52f34bd67de0d81",
+  "repository": "https://github.com/koshdb/package-themes",
+  "revision": "6f6be6b841484d4bc40f2c1ed857ec3a236213db",
   "ownerId": 366121442,
   "permissions": []
 }

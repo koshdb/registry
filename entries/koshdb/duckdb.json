@@ -3,8 +3,8 @@
   "kind": "driver",
   "name": "DuckDB",
   "version": "0.6.2",
-  "repository": "https://github.com/koshdb/drivers",
-  "revision": "d3a7587d6c1f1ac0a6ab05cdb64b3b1ac49e74be",
+  "repository": "https://github.com/koshdb/driver-duckdb",
+  "revision": "ba0d0b1b93d83bf4d5816bb7b34af779a7ef7df9",
   "ownerId": 366121442,
   "permissions": [
     "native-code",

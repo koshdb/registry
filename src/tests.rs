@@ -155,3 +155,19 @@ fn compare_reads_blobs_and_rejects_stale_indexes_and_mixed_changes() -> Result<(
     assert!(compare(root, &base, &proposed, "sample", 33).is_err());
     Ok(())
 }
+
+#[test]
+fn official_source_must_match_the_kind_and_entire_slug() -> Result<()> {
+    let id = "koshdb/mysql";
+    let source = include_str!("../entries/koshdb/mysql.json");
+    Entry::parse(id, source.as_bytes())?;
+    for wrong in [
+        "driver-redis",
+        "plugin-mysql",
+        "drivers",
+        "driver-mysql-dev",
+    ] {
+        assert!(Entry::parse(id, source.replace("driver-mysql", wrong).as_bytes()).is_err());
+    }
+    Ok(())
+}

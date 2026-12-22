@@ -1,0 +1,13 @@
+{
+  "id": "koshdb/kosh-tools",
+  "kind": "plugin",
+  "name": "Kosh Tools",
+  "version": "0.6.2",
+  "repository": "https://github.com/koshdb/plugin-kosh-tools",
+  "revision": "0b24a51c6092fe908967b19ed93b064f45e2871b",
+  "ownerId": 366121442,
+  "permissions": [
+    "native-code",
+    "local-files"
+  ]
+}

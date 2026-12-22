@@ -3,8 +3,8 @@
   "kind": "driver",
   "name": "MySQL and MariaDB",
   "version": "0.6.2",
-  "repository": "https://github.com/koshdb/drivers",
-  "revision": "d3a7587d6c1f1ac0a6ab05cdb64b3b1ac49e74be",
+  "repository": "https://github.com/koshdb/driver-mysql",
+  "revision": "b9bc135e2a43d7f4e8a4fb397441f9833651aec0",
   "ownerId": 366121442,
   "permissions": [
     "native-code",

@@ -77,7 +77,7 @@ fn split_id(id: &str) -> Result<(&str, &str)> {
 
 impl Entry {
     fn parse(id: &str, bytes: &[u8]) -> Result<Self> {
-        let (owner, _) = split_id(id)?;
+        let (owner, name) = split_id(id)?;
         ensure!(bytes.len() as u64 <= MAX_ENTRY, "Entry exceeds 4 KiB");
         let e: Self = serde_json::from_slice(bytes).map_err(|err| {
             anyhow::anyhow!(
@@ -113,13 +113,13 @@ impl Entry {
             .context("Use an HTTPS GitHub repository owned by this namespace")?;
         ensure!(slug(repo, 100), "Invalid repository slug");
         if owner == "koshdb" {
-            let expected = match e.kind {
-                Kind::Driver => "drivers",
-                Kind::Plugin => "plugins",
-                Kind::Package => "packages",
+            let prefix = match e.kind {
+                Kind::Driver => "driver",
+                Kind::Plugin => "plugin",
+                Kind::Package => "package",
             };
             ensure!(
-                repo == expected,
+                repo == format!("{prefix}-{name}"),
                 "Incorrect official repository for this kind"
             );
         }
