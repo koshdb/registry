@@ -1,0 +1,14 @@
+{
+  "id": "koshdb/s3",
+  "kind": "driver",
+  "name": "Amazon S3",
+  "version": "0.6.3",
+  "repository": "https://github.com/koshdb/driver-s3",
+  "revision": "4287d5a67e3ffacda2a0752d38cffc4771b1fed5",
+  "ownerId": 366121442,
+  "permissions": [
+    "native-code",
+    "database",
+    "network"
+  ]
+}

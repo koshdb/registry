@@ -2,9 +2,9 @@
   "id": "koshdb/kosh-tools",
   "kind": "plugin",
   "name": "Kosh Tools",
-  "version": "0.6.2",
+  "version": "0.6.3",
   "repository": "https://github.com/koshdb/plugin-kosh-tools",
-  "revision": "0b24a51c6092fe908967b19ed93b064f45e2871b",
+  "revision": "1ea90d34807e3667b610c78337a3ac77427c3916",
   "ownerId": 366121442,
   "permissions": [
     "native-code",
