@@ -1,0 +1,14 @@
+{
+  "id": "koshdb/jenkins",
+  "kind": "driver",
+  "name": "Jenkins",
+  "version": "0.6.5",
+  "repository": "https://github.com/koshdb/driver-jenkins",
+  "revision": "38bc4fa8d79ab251a513a6122a504768a7ec8436",
+  "ownerId": 366121442,
+  "permissions": [
+    "native-code",
+    "database",
+    "network"
+  ]
+}
