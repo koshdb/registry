@@ -1,0 +1,14 @@
+{
+  "id": "koshdb/rabbitmq",
+  "kind": "driver",
+  "name": "RabbitMQ",
+  "version": "0.6.5",
+  "repository": "https://github.com/koshdb/driver-rabbitmq",
+  "revision": "b9b875b0620f152fa6dcb7665ab43dcfa3411698",
+  "ownerId": 366121442,
+  "permissions": [
+    "native-code",
+    "database",
+    "network"
+  ]
+}
