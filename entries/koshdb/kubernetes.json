@@ -2,9 +2,9 @@
   "id": "koshdb/kubernetes",
   "kind": "driver",
   "name": "Kubernetes",
-  "version": "0.6.5",
+  "version": "0.6.6",
   "repository": "https://github.com/koshdb/driver-kubernetes",
-  "revision": "33a8c1d5d13d54d03597340fe8fe4aa5f36cd139",
+  "revision": "e7d100776a0dfb1f177cb0a4550597e5cee39cb5",
   "ownerId": 366121442,
   "permissions": [
     "native-code",
